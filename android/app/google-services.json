@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "47401731110",
+    "project_id": "prepaid-hub",
+    "storage_bucket": "prepaid-hub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47401731110:android:88b960da28bab275cf92e7",
+        "android_client_info": {
+          "package_name": "com.safyr.safyr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdc3__XE156ajezwdTiG3770-ATNyguSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
